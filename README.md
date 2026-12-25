@@ -730,25 +730,6 @@ The project applies core LLM engineering concepts to a practical financial resea
 
 ---
 
-# 👤 Author
-
-## Jocelyn C. Dumlao
-
-**Independent Data Scientist | Machine Learning Engineer**
-
-GitHub: [@jcdumlao14](https://github.com/jcdumlao14)
-
-FinInsight-AI is an independent project focused on applying modern information retrieval and generative AI techniques to practical financial research workflows.
-
----
-
-# 📄 License
-
-This project is provided for educational, research, and portfolio purposes.
-
-Please respect the licensing and usage requirements of all third-party datasets, documents, APIs, and models used with the project.
-
----
 
 ## ⭐ Project Status
 
